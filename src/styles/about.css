@@ -1,11 +1,11 @@
-.about-page { min-height: 100vh; }
+.about-page { min-height: 100vh; background: radial-gradient(var(--color-comic-ivory) .7px, transparent .7px) 0 0 / 9px 9px, radial-gradient(ellipse at 72% 42%, rgb(23 77 56 / 48%), transparent 46%), radial-gradient(ellipse at 22% 76%, rgb(48 32 68 / 92%), transparent 58%), var(--color-shadow-black); }
 .about-page .origin-story { width: min(1180px, 90%); margin-inline: auto; padding-block: 65px 90px; }
-.origin-story__intro { padding: clamp(2.5rem, 8vw, 7rem); border: 3px solid #080d0a; background: radial-gradient(ellipse at 80% 20%, rgb(23 77 56 / 45%), transparent 55%), var(--color-goblin-purple); box-shadow: 7px 7px 0 #080d0a; color: var(--color-comic-ivory); }
+.origin-story .origin-story__intro { padding: clamp(2.5rem, 8vw, 7rem); border: 0; background: transparent; box-shadow: none; color: var(--color-comic-ivory); }
 .origin-story__intro h1 { max-width: 15ch; margin-block: 15px; color: var(--color-goblin-gold); font-family: var(--font-display); font-size: clamp(3.5rem, 8vw, 7rem); line-height: .9; text-transform: uppercase; text-shadow: 5px 5px 0 #080d0a; }
-.origin-story__intro > p:last-child { max-width: 55ch; color: var(--color-metallic-sage); font-size: 1.1rem; }
+.origin-story .origin-story__intro > .origin-intro-copy { max-width: 55ch; margin-top: 28px; padding: 16px 20px; border: 2px solid var(--color-goblin-gold); background: rgb(16 23 20 / 88%); box-shadow: 5px 5px 0 var(--color-goblin-purple); color: var(--color-comic-ivory); font-size: 1.1rem; }
 .story-label, .story-chapter h2 { color: var(--color-goblin-gold); font-family: var(--font-mono); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
 .story-chapter { margin-top: 65px; }
-.story-chapter h2 { margin: 0 0 25px; font-family: var(--font-heading); font-size: clamp(1.8rem, 4vw, 2.8rem); letter-spacing: 0; }
+.story-chapter h2 { display: table; margin: 0 0 25px; padding: 7px 12px; border-left: 0; background: rgb(16 23 20 / 85%); color: var(--color-goblin-gold); font-family: var(--font-display); font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 400; letter-spacing: .035em; line-height: 1.05; text-shadow: 2px 2px 0 var(--color-goblin-purple); }
 .story-panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
 .story-panel { padding: clamp(1.4rem, 3vw, 2rem); border: 3px solid #080d0a; background: #f2efe6; box-shadow: 6px 6px 0 #080d0a; color: #080d0a; }
 .story-panel p { max-width: 65ch; }
@@ -37,9 +37,6 @@
 .training-card:hover { transform: translateY(-3px); }
 .training-card strong { color: var(--color-armour-green); font-family: var(--font-mono); }
 .training-card span { font-size: .9rem; }
-.about-page .site-footer { width: min(1180px, 90%); margin-inline: auto; padding-block: 25px; border-top: 1px solid rgb(169 185 168 / 20%); }
-.about-page .site-footer a { color: var(--color-goblin-gold); font-family: var(--font-mono); text-decoration: none; }
-
 @media (max-width: 800px) { .arsenal-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .training-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 650px) { .story-panels { grid-template-columns: 1fr; } .arsenal-grid, .training-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 400px) { .arsenal-grid, .training-grid { grid-template-columns: 1fr; } }

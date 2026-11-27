@@ -37,6 +37,4 @@
 .cv-panel h2 { margin-block: 8px; color: var(--color-goblin-gold); }
 .cv-panel p:last-child { color: #fffdf5; font-size: 1.05rem; }
 .cv-panel .button { flex-shrink: 0; }
-.experience-footer { display: flex; justify-content: space-between; width: min(1180px, 90%); margin-inline: auto; padding-block: 25px; border-top: 1px solid rgb(169 185 168 / 25%); }
-.experience-footer a { color: var(--color-goblin-gold); font-family: var(--font-mono); text-decoration: none; }
 @media (max-width: 700px) { .timeline-entry { grid-template-columns: 1fr; gap: 8px; } .achievement-grid, .education-recognition { grid-template-columns: 1fr; } .achievement-panel--featured, .education-recognition > div { grid-column: auto; } .cv-panel { align-items: flex-start; flex-direction: column; } }

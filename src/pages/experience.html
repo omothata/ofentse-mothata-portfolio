@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Professional experience, engineering contributions, education and recognition.">
-  <title>The Alliances | The Software Surgeon</title>
+  <meta name="description" content="Ofentse Mothata's software development experience, engineering contributions, education and recognition.">
+  <title>Experience | Ofentse Mothata</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Bebas+Neue&family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="../styles/experience.css">
 </head>
 <body>
-<header class="site-header"><nav class="site-nav" aria-label="Main navigation">
+<header class="site-header" id="top"><nav class="site-nav" aria-label="Main navigation">
   <a href="home.html">Home</a><a href="about.html">About Me</a><a href="arsenal.html">Skills</a><a href="projects.html">Projects</a><a href="experience.html" aria-current="page">Experience</a><a href="home.html#contact">Contact</a>
 </nav></header>
 <main class="experience-page">
@@ -36,8 +36,9 @@
 
   <section class="education-recognition" aria-labelledby="education-title"><div><p class="eyebrow">Education &amp; Recognition</p><h2 id="education-title">The Credentials</h2></div><article class="credential-card"><span class="experience-label">Education</span><h3>BSc Computer Science</h3><p>University of Cape Town · Graduated March 2026</p></article><article class="credential-card"><span class="experience-label">Recognition</span><h3>UCT Plus Gold Awards</h3><p>Exact award name and relevant year or years to be confirmed.</p></article></section>
 
-  <section class="cv-panel" aria-labelledby="cv-title"><div><p class="eyebrow">The full record</p><h2 id="cv-title">Want the details?</h2><p>Download my CV for a concise overview of my experience and qualifications.</p></div><a class="button" href="../../public/resources/cv.pdf">Download CV</a></section>
+  <section class="cv-panel" aria-labelledby="cv-title"><div><p class="eyebrow">The full record</p><h2 id="cv-title">Want the details?</h2><p>Download my CV for a concise overview of my experience and qualifications.</p></div><a class="button" href="../../OFENTSE%20Kgakishi%20MOTHATA_CV.pdf">Download CV</a></section>
 </main>
-<footer class="experience-footer"><a href="home.html#contact">Get in touch</a><a href="#top">Back to top ↑</a></footer>
+<footer class="site-footer"><div class="footer-inner"><p>© <span id="current-year"></span> · OFENTSE MOTHATA</p><div class="footer-links"><a href="home.html#contact">GET IN TOUCH ↗</a><a href="#top">BACK TO TOP ↑</a></div></div></footer>
+<script>document.querySelector("#current-year").textContent = new Date().getFullYear();</script>
 </body>
 </html>

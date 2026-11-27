@@ -4,10 +4,12 @@
 .arsenal-intro > p:last-child { max-width: 55ch; color: var(--color-metallic-sage); font-size: 1.1rem; }
 .story-label, .eyebrow { color: var(--color-goblin-gold); font-family: var(--font-mono); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
 .arsenal-category { margin-top: 42px; }
-.arsenal-category h2, .training-grounds h2 { margin-bottom: 18px; color: var(--color-goblin-gold); font-family: var(--font-heading); font-size: clamp(1.5rem, 3vw, 2rem); text-transform: uppercase; }
+.arsenal-category h2, .training-grounds h2 { margin: 0 0 18px; padding: 0; border: 0; background: transparent; color: var(--color-armour-green); font-family: var(--font-display); font-size: clamp(1.8rem, 3.5vw, 2.5rem); font-weight: 400; letter-spacing: .035em; line-height: 1; text-transform: uppercase; }
 .arsenal-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 15px; }
 .arsenal-item { min-height: 120px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 18px; border: 3px solid #080d0a; background: #f2efe6; box-shadow: 5px 5px 0 var(--color-armour-green); color: #080d0a; text-align: center; }
-.arsenal-icon { min-width: 42px; min-height: 42px; display: grid; place-items: center; padding: 5px; border-radius: 6px; background: var(--color-armour-green); color: white; font-family: var(--font-heading); font-size: .9rem; }
+.arsenal-icon { width: 48px; height: 48px; flex: 0 0 48px; display: block; color: var(--color-armour-green); }
+.arsenal-icon path, .arsenal-icon circle, .arsenal-icon rect, .arsenal-icon line, .arsenal-icon polyline { vector-effect: non-scaling-stroke; }
+.arsenal-category--practices .arsenal-icon { width: auto; height: auto; min-width: 42px; min-height: 42px; display: grid; place-items: center; padding: 5px; border-radius: 6px; background: var(--color-armour-green); color: white; font-family: var(--font-heading); font-size: .9rem; }
 .arsenal-item span:last-child { font-family: var(--font-mono); font-size: .8rem; font-weight: 700; }
 .training-grounds { margin-top: 75px; padding-top: 55px; border-top: 3px solid var(--color-goblin-gold); }
 .training-grounds .section-heading { margin-bottom: 28px; }
