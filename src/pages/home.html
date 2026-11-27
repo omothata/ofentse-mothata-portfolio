@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The portfolio of a software developer who enjoys solving problems and building practical software.">
+  <title>The Software Surgeon | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Bebas+Neue&family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="stylesheet" href="../styles/home.css">
+</head>
+<body>
+  <header class="site-header"><nav class="site-nav" aria-label="Main navigation">
+    <a href="home.html" aria-current="page">Home</a><a href="about.html">About Me</a><a href="arsenal.html">Skills</a><a href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="#contact">Contact</a>
+  </nav></header>
+  <main>
+    <section class="hero" id="home"><div class="hero-inner container">
+      <div class="hero-copy">
+        <span class="issue-label">Developer Portfolio · Issue No. 01</span>
+        <h1 class="hero-title">The <span>Software</span> Surgeon</h1>
+        <p class="hero-subtitle">Curious by nature. Analytical by instinct. Building software, solving problems and figuring out how things work.</p>
+        <div class="hero-actions"><a href="#projects" class="button">Explore My Work</a><a href="#contact" class="button button-secondary">Get In Touch</a></div>
+      </div>
+      <div class="hero-art" aria-label="Original hero artwork to be added">
+        <span class="binary-decoration binary-one" aria-hidden="true">101001 0101 1100</span>
+        <div class="hero-artwork-placeholder"><p class="art-placeholder-text">ORIGINAL MASKED GLIDER-RIDER ARTWORK</p></div>
+        <span class="binary-decoration binary-two" aria-hidden="true">010101 1100 101</span>
+        <span class="hero-caption">LET'S BUILD SOMETHING!</span>
+      </div>
+    </div></section>
+
+    <section class="section behind-mask" id="about"><div class="container speech-layout">
+      <div class="speech-label">BEHIND<br>THE MASK</div>
+      <article class="speech-panel"><h2>Meet the Developer</h2><p class="speech-role">Software Developer</p>
+        <p>I'm a software developer who enjoys solving complex problems, exploring how systems work and building practical solutions. I believe good software should be useful, reliable and thoughtfully engineered.</p>
+        <a href="about.html" class="text-link">Read My Origin Story →</a>
+      </article>
+    </div></section>
+
+    <section class="section experience" id="experience"><div class="container">
+      <div class="section-heading"><p class="eyebrow">The people, places and challenges</p><h2 class="section-title">The Alliances</h2><p class="section-description">Every challenge adds something to the story. Here's a look at experience and achievements shaping my development as an engineer.</p></div>
+      <div class="timeline"><article class="timeline-item"><p class="timeline-date">MAY 2026 — PRESENT</p><div class="timeline-content"><h3>Graduate Software Developer</h3><p>Derivco</p></div></article></div>
+      <h3 class="achievement-heading">A Notable Achievement</h3>
+      <div class="achievement-grid"><article class="achievement-card"><span class="achievement-number">43%</span><h3>Fewer Dependency Calls</h3><p>Implemented an in-memory cache that reduced dependency calls to a high-traffic endpoint.</p></article></div>
+      <div class="experience-actions"><a href="experience.html" class="button">Explore Experience</a><a href="../../public/resources/cv.pdf" class="button button-secondary">Download CV</a></div>
+    </div></section>
+
+    <section class="section projects" id="projects"><div class="container">
+      <div class="section-heading"><p class="eyebrow">Ideas brought to life</p><h2 class="section-title">Experiments in the Lab</h2><p class="section-description">A collection of projects and experiments that let me explore different approaches to building software.</p></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-art">PERSONAL<br>CURRICULUM BUILDER</div><div class="project-content"><span class="project-status">In Development</span><h3>Personal Curriculum Builder</h3><p>A curriculum planning tool currently in progress. Details will reflect features as they are implemented.</p><a href="projects.html#personal-curriculum-builder" class="project-link">Explore Project →</a></div></article>
+        <article class="project-card"><div class="project-art project-art-snake">SNAKE</div><div class="project-content"><span class="project-status">GitHub Project</span><h3>Snake</h3><p>A Snake game project.</p><a href="https://github.com/omothata/snake" class="project-link">View on GitHub →</a></div></article>
+      </div>
+      <div class="section-action"><a href="projects.html" class="button">Explore All Projects</a></div>
+    </div></section>
+
+    <section class="section arsenal" id="skills"><div class="container">
+      <div class="section-heading"><p class="eyebrow">Tools of the trade</p><h2 class="section-title">The Arsenal</h2><p class="section-description">A selection of technologies and practices from my toolkit.</p></div>
+      <p>Languages, frameworks, databases, cloud tools and engineering practices.</p>
+      <a href="arsenal.html" class="button">Explore My Arsenal</a>
+    </div></section>
+
+    <section class="section contact" id="contact"><div class="container"><div class="contact-inner">
+      <div class="contact-copy"><p class="eyebrow">The next chapter starts here</p><h2 class="contact-title">Your Move.</h2><p>Have a project in mind, an interesting opportunity or just want to talk about software? Send a signal.</p></div>
+      <div class="contact-links"><a href="mailto:[Your email address]">Email Me ↗</a><a href="[Your LinkedIn profile URL]">LinkedIn ↗</a><a href="https://github.com/omothata">GitHub ↗</a><a href="../../public/resources/cv.pdf">View CV ↓</a></div>
+    </div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><p>© <span id="current-year"></span> · THE SOFTWARE SURGEON</p><a href="#home" class="back-to-top">BACK TO TOP ↑</a></div></footer>
+  <script>document.querySelector("#current-year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

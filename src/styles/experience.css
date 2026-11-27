@@ -1,0 +1,42 @@
+.experience-page { width: min(1180px, 90%); margin-inline: auto; padding-block: 65px 90px; }
+.experience-page { font-size: 1rem; line-height: 1.7; }
+.experience-intro { margin-bottom: 75px; padding: clamp(2.5rem, 8vw, 7rem); border: 3px solid #080d0a; background: radial-gradient(ellipse at 80% 20%, rgb(23 77 56 / 45%), transparent 55%), var(--color-goblin-purple); box-shadow: 7px 7px 0 #080d0a; }
+.experience-intro h1 { margin-block: 12px; color: var(--color-goblin-gold); font-family: var(--font-display); font-size: clamp(4rem, 10vw, 8rem); line-height: .9; text-transform: uppercase; text-shadow: 5px 5px 0 #080d0a; }
+.experience-intro > p:last-child { max-width: 58ch; color: #e1e8df; font-size: 1.15rem; }
+.experience-page .eyebrow { color: var(--color-goblin-gold); font-family: var(--font-mono); font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; }
+.experience-section { margin-top: 75px; }
+.section-heading { margin-bottom: 28px; }
+.section-heading h2, .education-recognition h2, .cv-panel h2 { color: var(--color-comic-ivory); font-family: var(--font-heading); font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1; text-transform: uppercase; }
+.section-description { max-width: 620px; color: #d0d8d0; font-size: 1.05rem; }
+.career-timeline { display: grid; gap: 20px; padding-left: 30px; border-left: 3px solid var(--color-goblin-gold); }
+.timeline-entry { position: relative; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 28px; padding: 28px; border: 1px solid var(--color-metallic-sage); background: #f2efe6; color: #101714; }
+.timeline-entry::before { position: absolute; top: 34px; left: -39px; width: 14px; height: 14px; border: 3px solid var(--color-shadow-black); border-radius: 50%; background: var(--color-goblin-gold); box-shadow: 0 0 0 2px var(--color-goblin-gold); content: ""; }
+.timeline-entry--featured { border-color: var(--color-goblin-gold); }
+.timeline-date, .experience-label, .achievement-index { color: var(--color-armour-green); font-family: var(--font-mono); font-size: .85rem; font-weight: 700; }
+.experience-label, .achievement-index { text-transform: uppercase; letter-spacing: .08em; }
+.timeline-entry h3 { margin-block: 8px; color: #101714; font-family: var(--font-heading); font-size: 1.6rem; text-transform: uppercase; }
+.achievement-panel h3, .credential-card h3 { margin-block: 8px; color: var(--color-comic-ivory); font-family: var(--font-heading); font-size: 1.6rem; text-transform: uppercase; }
+.credential-card h3 { color: var(--color-armour-green); }
+.timeline-org { color: var(--color-armour-green); font-weight: 700; }
+.timeline-entry p, .timeline-entry li { color: #202820; }
+.timeline-entry ul { padding-left: 20px; }
+.tech-line strong, .skill-line strong { color: var(--color-goblin-gold); }
+.achievement-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.achievement-panel { padding: 28px; border: 3px solid #080d0a; background: #f2efe6; box-shadow: 6px 6px 0 var(--color-armour-green); color: #18211b; }
+.achievement-panel--featured { grid-column: 1 / -1; background: #174d38; color: #fffdf5; }
+.achievement-panel h3 { color: inherit; font-size: clamp(1.4rem, 2.5vw, 1.8rem); }
+.achievement-panel p { font-size: 1rem; line-height: 1.7; }
+.achievement-callout { margin: 12px 0; color: var(--color-goblin-gold); font-family: var(--font-display); font-size: clamp(3rem, 8vw, 5.5rem); line-height: 1; }
+.skill-line { font-size: .95rem; }
+.education-recognition { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 85px; padding: 32px; border: 3px solid #080d0a; background: var(--color-goblin-purple); box-shadow: 7px 7px 0 #080d0a; }
+.education-recognition > div { grid-column: 1 / -1; }
+.credential-card { padding: 22px; background: var(--color-comic-ivory); color: #080d0a; }
+.credential-card h3 { color: var(--color-armour-green); }
+.credential-card p { margin-bottom: 0; }
+.cv-panel { display: flex; justify-content: space-between; align-items: center; gap: 30px; margin-top: 65px; padding: clamp(25px, 5vw, 50px); border: 3px solid #080d0a; background: var(--color-armour-green); box-shadow: 7px 7px 0 #080d0a; }
+.cv-panel h2 { margin-block: 8px; color: var(--color-goblin-gold); }
+.cv-panel p:last-child { color: #fffdf5; font-size: 1.05rem; }
+.cv-panel .button { flex-shrink: 0; }
+.experience-footer { display: flex; justify-content: space-between; width: min(1180px, 90%); margin-inline: auto; padding-block: 25px; border-top: 1px solid rgb(169 185 168 / 25%); }
+.experience-footer a { color: var(--color-goblin-gold); font-family: var(--font-mono); text-decoration: none; }
+@media (max-width: 700px) { .timeline-entry { grid-template-columns: 1fr; gap: 8px; } .achievement-grid, .education-recognition { grid-template-columns: 1fr; } .achievement-panel--featured, .education-recognition > div { grid-column: auto; } .cv-panel { align-items: flex-start; flex-direction: column; } }

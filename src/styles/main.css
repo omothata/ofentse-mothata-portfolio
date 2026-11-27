@@ -1,0 +1,115 @@
+:root {
+  color-scheme: light;
+  --color-armour-green: #174d38;
+  --color-goblin-purple: #302044;
+  --color-goblin-gold: #c6a943;
+  --color-shadow-black: #101714;
+  --color-comic-ivory: #e9e5d9;
+  --color-metallic-sage: #a9b9a8;
+  --color-brand-primary: var(--color-armour-green);
+  --color-brand-secondary: var(--color-goblin-purple);
+  --color-brand-accent: var(--color-goblin-gold);
+  --font-display: "Bebas Neue", Impact, sans-serif;
+  --font-heading: "Anton", Impact, sans-serif;
+  --font-comic: "Bangers", "Arial Black", sans-serif;
+  --font-body: "Roboto", Arial, sans-serif;
+  --font-mono: "Roboto Mono", monospace;
+  --content-max-width: 1440px;
+  --page-gutter: clamp(1rem, 4vw, 3rem);
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-7: 4rem;
+  --space-8: 6rem;
+  --border-strong: 3px solid var(--color-shadow-black);
+  --border-standard: 2px solid var(--color-shadow-black);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-comic-ivory);
+  color: var(--color-shadow-black);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--color-goblin-gold);
+  outline-offset: 4px;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  background: rgb(16 23 20 / 96%);
+  border-bottom: 2px solid var(--color-armour-green);
+  backdrop-filter: blur(10px);
+}
+
+.site-nav {
+  width: 100%;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2) var(--space-4);
+  padding-block: var(--space-3);
+}
+
+.site-nav a {
+  color: var(--color-comic-ivory);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+  text-underline-offset: 0.25em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  color: var(--color-goblin-gold);
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

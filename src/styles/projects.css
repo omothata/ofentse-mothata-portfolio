@@ -1,0 +1,30 @@
+.projects-page { display: flex; flex-direction: column; width: min(1180px, 90%); margin-inline: auto; padding-block: 65px 90px; }
+.projects-intro { margin-bottom: 75px; padding: clamp(2.5rem, 8vw, 7rem); border: 3px solid #080d0a; background: radial-gradient(ellipse at 80% 20%, rgb(23 77 56 / 45%), transparent 55%), var(--color-goblin-purple); box-shadow: 7px 7px 0 #080d0a; }
+.projects-intro h1 { margin-block: 12px; color: var(--color-goblin-gold); font-family: var(--font-display); font-size: clamp(4rem, 10vw, 8rem); line-height: .9; text-transform: uppercase; text-shadow: 5px 5px 0 #080d0a; }
+.projects-intro > p:last-child { max-width: 58ch; color: var(--color-metallic-sage); font-size: 1.1rem; }
+.projects-page .eyebrow { color: var(--color-goblin-gold); font-family: var(--font-mono); font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; }
+.project-section { margin-top: 75px; }
+.project-section[aria-labelledby="collaborative-title"] { order: 1; }
+.project-section[aria-labelledby="featured-title"] { order: 2; }
+.project-section[aria-labelledby="workshop-title"] { order: 3; }
+.project-section[aria-labelledby="side-quests-title"] { order: 4; }
+.section-heading { margin-bottom: 28px; }
+.section-heading h2 { color: var(--color-comic-ivory); font-family: var(--font-heading); font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1; text-transform: uppercase; }
+.section-description { max-width: 620px; color: var(--color-metallic-sage); }
+.project-grid { display: grid; grid-template-columns: 1fr; align-items: start; gap: 25px; }
+.project-grid--featured { grid-template-columns: 1fr; }
+.project-card { overflow: hidden; border: 3px solid #080d0a; background: var(--color-comic-ivory); box-shadow: 7px 7px 0 #080d0a; color: #080d0a; }
+.project-card--large .project-art { min-height: 310px; }
+.project-card--wide { display: grid; grid-template-columns: .75fr 1.25fr; }
+.project-art { min-height: 220px; display: grid; place-items: center; padding: 25px; background: radial-gradient(circle at 30% 40%, rgb(198 169 67 / 45%), transparent 35%), var(--color-armour-green); color: var(--color-comic-ivory); font-family: var(--font-comic); font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1; text-align: center; }
+.project-art--snake, .project-art--civic { background: radial-gradient(circle at 70% 30%, rgb(169 185 168 / 40%), transparent 35%), var(--color-goblin-purple); }
+.project-art--remote { background: linear-gradient(135deg, var(--color-goblin-purple), var(--color-armour-green)); }
+.project-art--curriculum { background: linear-gradient(135deg, var(--color-armour-green), #101714); }
+.project-content { padding: clamp(22px, 4vw, 32px); }
+.project-status { display: inline-block; margin-bottom: 12px; padding: 5px 9px; background: var(--color-goblin-gold); font-family: var(--font-mono); font-size: .68rem; font-weight: 700; text-transform: uppercase; }
+.project-content h3 { margin-bottom: 12px; font-family: var(--font-heading); font-size: 1.8rem; text-transform: uppercase; }
+.project-content p { color: #343a35; }
+.project-link { display: inline-block; margin-top: 15px; border-bottom: 2px solid var(--color-goblin-gold); color: var(--color-armour-green); font-family: var(--font-mono); font-size: .8rem; font-weight: 700; text-decoration: none; text-transform: uppercase; }
+.projects-footer { display: flex; justify-content: space-between; width: min(1180px, 90%); margin-inline: auto; padding-block: 25px; border-top: 1px solid rgb(169 185 168 / 25%); }
+.projects-footer a { color: var(--color-goblin-gold); font-family: var(--font-mono); text-decoration: none; }
+@media (max-width: 700px) { .project-grid, .project-grid--featured, .project-card--wide { grid-template-columns: 1fr; } .project-card--large .project-art { min-height: 230px; } }
