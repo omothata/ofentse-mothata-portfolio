@@ -5,7 +5,7 @@
 .origin-story .origin-story__intro > .origin-intro-copy { max-width: 55ch; margin-top: 28px; padding: 16px 20px; border: 2px solid var(--color-goblin-gold); background: rgb(16 23 20 / 88%); box-shadow: 5px 5px 0 var(--color-goblin-purple); color: var(--color-comic-ivory); font-size: 1.1rem; }
 .story-label, .story-chapter h2 { color: var(--color-goblin-gold); font-family: var(--font-mono); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
 .story-chapter { margin-top: 65px; }
-.story-chapter h2 { display: table; margin: 0 0 25px; padding: 7px 12px; border-left: 0; background: rgb(16 23 20 / 85%); color: var(--color-goblin-gold); font-family: var(--font-display); font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 400; letter-spacing: .035em; line-height: 1.05; text-shadow: 2px 2px 0 var(--color-goblin-purple); }
+.story-chapter h2 { display: table; margin: 0 0 25px; padding: 6px 10px; border: 2px solid var(--color-shadow-black); background: var(--color-goblin-gold); box-shadow: 3px 3px 0 var(--color-shadow-black); color: var(--color-shadow-black); font-family: var(--font-display); font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 400; letter-spacing: .035em; line-height: 1.05; }
 .story-panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
 .story-panel { padding: clamp(1.4rem, 3vw, 2rem); border: 3px solid #080d0a; background: #f2efe6; box-shadow: 6px 6px 0 #080d0a; color: #080d0a; }
 .story-panel p { max-width: 65ch; }

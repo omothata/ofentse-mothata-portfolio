@@ -1,6 +1,6 @@
 # Ofentse Mothata — Portfolio
 
-A comic-book-inspired portfolio for **Ofentse Mothata**, a software developer and University of Cape Town Computer Science graduate. The site introduces Ofentse, highlights professional experience and selected GitHub projects, and provides contact details and a downloadable CV.
+A comic-book-inspired portfolio for **Ofentse Mothata**, a software developer and University of Cape Town Computer Science graduate. The site introduces Ofentse, highlights her professional experience and GitHub projects, and provides contact details and a downloadable CV.
 
 ## Open the portfolio
 
@@ -9,10 +9,10 @@ This is a static HTML and CSS site; no package installation or build step is req
 ## Pages
 
 - **Home** — introduction, Derivco experience, CitizenService and MzanziBuilds project previews, skills preview, and contact links.
-- **About Me** — Ofentse's software development origin story.
-- **Skills** — programming languages, frameworks, infrastructure, tools, engineering practices, and learning resources.
-- **Projects** — personal and collaborative projects.
-- **Experience** — professional experience, engineering contributions, education, and CV.
+- **About Me** — Ofentse's origin story, told in third person.
+- **Skills** — programming languages, frameworks, data and infrastructure, development tools, and engineering practices.
+- **Projects** — CitizenService and MzanziBuilds, followed by projects in progress.
+- **Experience** — career timeline, achievements within the Derivco role, education, recognition, and CV.
 
 ## Project layout
 
@@ -21,7 +21,7 @@ This is a static HTML and CSS site; no package installation or build step is req
 ├── index.html
 ├── src/
 │   ├── pages/       # Static HTML pages
-│   └── styles/      # Shared and page-specific CSS
+│   └── styles/      # Shared tokens and page-specific CSS
 ├── public/
 │   └── resources/
 │       └── images/  # Portfolio imagery

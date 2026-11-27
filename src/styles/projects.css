@@ -1,14 +1,15 @@
+.projects-body { background: radial-gradient(var(--color-comic-ivory) .7px, transparent .7px) 0 0 / 9px 9px, radial-gradient(ellipse at 72% 42%, rgb(23 77 56 / 48%), transparent 46%), radial-gradient(ellipse at 22% 76%, rgb(48 32 68 / 92%), transparent 58%), var(--color-shadow-black); }
 .projects-page { display: flex; flex-direction: column; width: min(1180px, 90%); margin-inline: auto; padding-block: 65px 90px; }
 .projects-intro { margin-bottom: 75px; padding: clamp(2.5rem, 8vw, 7rem); border: 3px solid #080d0a; background: radial-gradient(ellipse at 80% 20%, rgb(23 77 56 / 45%), transparent 55%), var(--color-goblin-purple); box-shadow: 7px 7px 0 #080d0a; }
 .projects-intro h1 { margin-block: 12px; color: var(--color-goblin-gold); font-family: var(--font-display); font-size: clamp(4rem, 10vw, 8rem); line-height: .9; text-transform: uppercase; text-shadow: 5px 5px 0 #080d0a; }
 .projects-intro > p:last-child { max-width: 58ch; color: var(--color-metallic-sage); font-size: 1.1rem; }
-.projects-page .eyebrow { color: var(--color-goblin-gold); font-family: var(--font-mono); font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; }
+.projects-page .eyebrow { display: inline-block; margin: 0 0 12px; padding: 6px 10px; border: 2px solid var(--color-shadow-black); background: var(--color-goblin-gold); color: var(--color-shadow-black); box-shadow: 3px 3px 0 var(--color-shadow-black); font-family: var(--font-mono); font-size: .85rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 .project-section { margin-top: 75px; }
 .project-section[aria-labelledby="featured-title"] { order: 1; }
 .project-section[aria-labelledby="workshop-title"] { order: 2; }
 .project-section[aria-labelledby="side-quests-title"] { order: 3; }
 .section-heading { margin-bottom: 28px; }
-.section-heading h2 { color: var(--color-comic-ivory); font-family: var(--font-heading); font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1; text-transform: uppercase; }
+.section-heading h2 { margin: 0; color: var(--color-comic-ivory); font-family: var(--font-display); font-size: clamp(3rem, 6vw, 5rem); font-weight: 400; letter-spacing: .025em; line-height: .95; text-shadow: 3px 3px 0 var(--color-goblin-purple); text-transform: uppercase; }
 .section-description { max-width: 620px; color: var(--color-metallic-sage); }
 .project-grid { display: grid; grid-template-columns: 1fr; align-items: start; gap: 25px; }
 .project-grid--featured { grid-template-columns: 1fr; }
