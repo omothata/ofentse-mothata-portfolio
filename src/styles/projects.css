@@ -18,7 +18,6 @@
 .project-card--wide { display: grid; grid-template-columns: .75fr 1.25fr; }
 .project-art { min-height: 220px; display: grid; place-items: center; padding: 25px; background: radial-gradient(circle at 30% 40%, rgb(198 169 67 / 45%), transparent 35%), var(--color-armour-green); color: var(--color-comic-ivory); font-family: var(--font-comic); font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1; text-align: center; }
 .project-art--snake, .project-art--civic { background: radial-gradient(circle at 70% 30%, rgb(169 185 168 / 40%), transparent 35%), var(--color-goblin-purple); }
-.project-art--remote { background: linear-gradient(135deg, var(--color-goblin-purple), var(--color-armour-green)); }
 .project-art--curriculum { background: linear-gradient(135deg, var(--color-armour-green), #101714); }
 .project-content { padding: clamp(22px, 4vw, 32px); }
 .project-status { display: inline-block; margin-bottom: 12px; padding: 5px 9px; background: var(--color-goblin-gold); font-family: var(--font-mono); font-size: .68rem; font-weight: 700; text-transform: uppercase; }

@@ -171,52 +171,7 @@ The visual treatment should distinguish these projects from the featured experim
 
 Use an explicit status label such as "In Development" or "Under Improvement".
 
-## Project 04 — LG TV Remote
-
-**Tagline:** Turning a browser into a television remote.
-
-### Description
-
-A web-based remote control designed to communicate with LG smart televisions. The project explores how a browser application can discover and communicate with an external device to provide remote-control functionality.
-
-### Project details
-
-- **Category:** Device integration / web application
-- **Status:** Partially working — backend improvements and further testing required
-- **Technologies:** HTML, CSS and [verify remaining technologies]
-- **Contribution:** Personal project
-
-### Current focus
-
-Improving the backend communication and testing connection, pairing and remote-control functionality.
-
-A simulated television environment is being investigated to support development without requiring a physical television.
-
-### Future testing goals
-
-- Test TV discovery.
-- Test connection and pairing.
-- Test remote-control commands.
-- Test connection failures and reconnection.
-- Verify compatibility against a physical LG webOS television when possible.
-
-### Buttons
-
-- View Source Code
-
-### Design notes
-
-- Use a smaller project card.
-- Include an image of the remote interface.
-- Display the development status.
-- Explain the device-integration aspect.
-- Do not claim full compatibility with LG televisions until verified.
-
-**Repository:** Private — add a public demonstration or source link if the project is made accessible.
-
----
-
-## Project 05 — Personal Curriculum Builder
+## Project 04 — Personal Curriculum Builder
 
 **Tagline:** A more intentional way to learn outside working hours.
 
@@ -322,7 +277,6 @@ The featured projects should have stronger visual emphasis. Supporting projects 
 | MzanziBuilds | Largest featured panel |
 | Snake | Smaller featured panel |
 | CitizenService | Wide collaborative panel |
-| LG TV Remote | Compact workshop card |
 | Personal Curriculum Builder | Compact workshop card initially; featured later |
 | Frontend Mentor challenges | Small gallery cards |
 
@@ -399,7 +353,6 @@ Do not display non-functional buttons or links.
 | MzanziBuilds | Featured Experiments | High |
 | Snake | Featured Experiments | Medium |
 | CitizenService | Collaborative Experiment | High |
-| LG TV Remote | In the Workshop | Medium |
 | Personal Curriculum Builder | In the Workshop | High |
 | Frontend Mentor challenges | Side Quests | Low |
 
@@ -407,7 +360,7 @@ Do not display non-functional buttons or links.
 
 The Experiments should tell a story of curiosity, experimentation and practical development.
 
-MzanziBuilds demonstrates the ambition to build a platform. Snake adds an interactive element. CitizenService demonstrates collaboration and practical problem-solving. LG TV Remote shows experimentation with device integration. Personal Curriculum Builder demonstrates product thinking and full-stack development.
+MzanziBuilds demonstrates the ambition to build a platform. Snake adds an interactive element. CitizenService demonstrates collaboration and practical problem-solving. Personal Curriculum Builder demonstrates product thinking and full-stack development.
 
 The smaller frontend challenges provide additional evidence of continued learning without taking attention away from the larger projects.
 
